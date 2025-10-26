@@ -1,0 +1,531 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+/* for apper navbar */
+.apper {
+  display: block !important;
+  animation: slideIn 0.4s ease forwards;
+}
+/* Navbar */
+.section-nav {
+  width: 100%;
+  height: 100vh;
+  background-image: url("../starter-code/assets/technology/background-technology-mobile.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo {
+  margin-top: -3.5rem;
+  margin-left: 1rem;
+}
+
+hr {
+  display: none;
+}
+.section-nav .navbar {
+  position: absolute;
+  top: -0.1%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  display: flex;
+  align-items: center;
+  display: none;
+  transition: transform 0.4s ease-in-out;
+  z-index: 10;
+}
+
+.menu-icon {
+  color: white;
+  font-size: 2rem;
+  padding: 1rem;
+  cursor: pointer;
+  z-index: 20;
+  position: relative;
+  transition: transform 0.3s ease;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ul-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 3rem;
+  width: 100%;
+  max-width: 1000px;
+  padding: 1.6rem 0;
+  margin: 1.5rem 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ul-nav li {
+  list-style: none;
+  color: white;
+  padding-left: 1rem;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.ul-nav li:hover {
+  color: #a8d8ff;
+}
+
+.ul-nav span {
+  color: white;
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* for apper navbar */
+.apper {
+  display: block !important;
+  animation: slideIn 0.4s ease forwards;
+}
+
+.tech::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  left: 127px;
+  width: 150px;
+  height: 3px;
+  background: white;
+}
+/* End Navbar */
+
+/* Technology */
+
+.container-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 2rem;
+  color: white;
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.r-div h2 {
+  font-family: "Bellefair", serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  color: #ffffff;
+  text-align: center;
+  margin: 1.3rem auto;
+}
+.text-tech {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 0.4em;
+  color: white;
+}
+
+.activespan {
+  background: white !important;
+  color: black;
+}
+.launch {
+  margin: 1rem 4rem;
+  line-height: 27px;
+  font-size: clamp(0.5em, 13px, 2em);
+}
+
+.p-h {
+  margin-top: 0.8rem;
+}
+
+.spans {
+  display: flex;
+  gap: 15px;
+}
+
+.spans span {
+  display: flex;
+  justify-content: center;
+  width: 50px;
+  align-items: center;
+  height: 50px;
+  border: 1px solid gray;
+  border-radius: 50%;
+}
+
+.container-div img {
+  height: 30vh;
+}
+
+/* End Technology */
+
+/* Media For Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  .menu-icon {
+    display: none;
+  }
+
+  .section-nav {
+    width: 100%;
+    height: 100vh;
+    background-image: url("../starter-code/assets/technology/background-technology-tablet.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .section-nav .navbar {
+    display: flex !important;
+    position: fixed !important;
+    top: 1%;
+    right: 0;
+    left: auto !important;
+    width: 80%;
+    max-width: 550px;
+    height: 82px;
+    align-items: center;
+    justify-content: flex-end;
+    background: rgba(29, 33, 43, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(3px);
+    z-index: 999;
+    overflow: hidden;
+  }
+
+  .section-nav .navbar .ul-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    align-items: center;
+  }
+  .ul-nav li:hover {
+    color: #a8d8ff !important;
+  }
+  .section-nav .navbar .ul-nav li {
+    color: #fff;
+    font-size: 17px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    padding: 6px 0;
+  }
+  .tech::after {
+    content: "";
+    position: absolute;
+    bottom: -23px;
+    left: 400px;
+    width: 137px;
+    height: 3px;
+    background: white;
+  }
+  .logo {
+    transform: translateY(85px);
+    margin-left: 2rem;
+  }
+
+  /* Technology */
+  .container-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 1rem;
+    color: white;
+    position: absolute;
+    top: 54%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .text-tech {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 0.4em;
+    color: white;
+  }
+
+  .launch {
+    margin: 0 15rem;
+    line-height: 30px;
+    font-size: clamp(0.5em, 1.2em, 2em);
+  }
+
+  .flight {
+    font-family: "Bellefair", serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+    color: #ffffff;
+    text-align: center;
+    margin: 1.3rem auto;
+  }
+
+  .p-h p {
+    font-size: 1.3em;
+  }
+  .spans {
+    display: flex;
+    gap: 15px;
+  }
+
+  .spans span {
+    display: flex;
+    justify-content: center;
+    width: 50px;
+    align-items: center;
+    height: 50px;
+    border: 1px solid gray;
+    border-radius: 50%;
+    font-size: 1.3em;
+  }
+
+  .container-div .space-3 {
+    font-size: 1.5em;
+  }
+  .container-div img {
+    height: 50vh;
+  }
+
+  /* End Technology */
+}
+
+/* media For Desktop */
+@media (min-width: 1024px) {
+  * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  .menu-icon {
+    display: none;
+  }
+
+  .section-nav {
+    width: 100%;
+    height: 100vh;
+    background-image: url("../starter-code/assets/technology/background-technology-desktop.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+  }
+
+  .section-nav .navbar {
+    display: flex !important;
+    position: fixed !important;
+    top: 5%;
+    right: 0;
+    left: auto !important;
+    width: 60%;
+    max-width: 850px;
+    height: 82px;
+    align-items: center;
+    justify-content: flex-end;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(3px);
+    z-index: 999;
+    overflow: hidden;
+  }
+
+  .section-nav .navbar .ul-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    align-items: center;
+  }
+
+  .ul-nav li:hover {
+    color: #a8d8ff !important;
+  }
+  .section-nav .navbar .ul-nav li {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    padding: 6px 0;
+  }
+  .tech::after {
+    content: "";
+    position: absolute;
+    bottom: -23px;
+    left: 580px;
+    width: 140px;
+    height: 3px;
+    background: white;
+  }
+  .logo {
+    transform: translateY(100px);
+    margin-left: 60px;
+  }
+
+  .hr-nav {
+    display: flex;
+    position: absolute;
+    top: 8%;
+    left: 160px;
+    width: 630px;
+    border: 1px solid rgba(255, 255, 255, 0.137);
+    z-index: 1000;
+  }
+
+  .container-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    color: white;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    gap: 6rem;
+    width: 80%;
+  }
+
+  .container-div img {
+    width: 50%;
+    height: auto;
+  }
+
+  .text-tech {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4rem;
+
+    text-align: left;
+  }
+
+  .r-div {
+    width: 420px;
+    text-align: left;
+  }
+
+  .p-h {
+    width: 100%;
+    text-align: left;
+    margin: 0 0 1rem 0;
+  }
+  .spans {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: static;
+    left: 70px;
+  }
+
+  .spans span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    font-size: 1.3em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .spans span:hover {
+    border-color: white;
+    background-color: white;
+    color: black;
+  }
+
+  .r-div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .p-h p {
+    font-size: 1.2rem;
+    color: #d0d6f9;
+  }
+
+  .p-h h2 {
+    font-family: "Bellefair", serif;
+    font-size: 2rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+    color: #ffffff;
+    text-align: left;
+    margin: 1.3rem 0;
+  }
+
+  .launch {
+    width: 100% !important;
+    margin: 0;
+    text-align: left;
+    color: #d0d6f9;
+    line-height: 1.9rem;
+  }
+
+  .space-3 {
+    position: absolute;
+    top: -80px;
+    left: 115px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .tech-img {
+    width: 400px !important;
+    height: auto;
+  }
+}
