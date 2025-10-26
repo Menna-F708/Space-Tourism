@@ -35,9 +35,9 @@ capsule to reenter the Earth's atmosphere without wings. Our capsule is where
 you'll spend your time during the flight. It includes a space gym, cinema, 
 and plenty of other activities to keep you entertained.`;
         image.src =
-          "../starter-code/assets/technology/image-space-capsule-landscape.jpg";
+          "./assets/technology/image-space-capsule-landscape.jpg";
         source.srcset =
-          "../starter-code/assets/technology/image-space-capsule-portrait.jpg";
+          "./assets/technology/image-space-capsule-portrait.jpg";
       } else if (index === 1) {
         title.textContent = "The terminology...";
         flight.textContent = "Spaceport";
@@ -46,9 +46,9 @@ by analogy to the seaport for ships or airport for aircraft. Based in the
 famous Cape Canaveral, our spaceport is ideally situated to take advantage 
 of the Earth’s rotation for launch.`;
         image.src =
-          "../starter-code/assets/technology/image-spaceport-landscape.jpg";
+          "./assets/technology/image-spaceport-landscape.jpg";
         source.srcset =
-          "../starter-code/assets/technology/image-spaceport-portrait.jpg";
+          "./assets/technology/image-spaceport-portrait.jpg";
       } else if (index === 2) {
         title.textContent = "The terminology...";
         flight.textContent = "Launch vehicle";
@@ -57,9 +57,9 @@ payload from Earth's surface to space, usually to Earth orbit or beyond. Our
 WEB-X carrier rocket is the most powerful in operation. Standing 150 metres tall, 
 it's quite an awe-inspiring sight on the launch pad!`;
         image.src =
-          "../starter-code/assets/technology/image-launch-vehicle-landscape.jpg";
+          "./assets/technology/image-launch-vehicle-landscape.jpg";
         source.srcset =
-          "../starter-code/assets/technology/image-launch-vehicle-portrait.jpg";
+          "./assets/technology/image-launch-vehicle-portrait.jpg";
       }
 
       image.classList.remove("fade");

@@ -1,3 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Bellefair&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+
+
 * {
   padding: 0;
   margin: 0;
@@ -10,7 +15,7 @@
 .section-nav {
   width: 100%;
   height: 100vh;
-  background-image: url("../starter-code/assets/crew/background-crew-mobile.jpg");
+  background-image: url("./assets/crew/background-crew-mobile.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -133,7 +138,7 @@ hr {
 
 .spans {
   display: flex;
-  gap: 15px;
+  gap: 25px;
 }
 
 .spans span {
@@ -199,7 +204,7 @@ hr {
   .section-nav {
     width: 100%;
     height: 100vh;
-    background-image: url("../starter-code/assets/crew/background-crew-tablet.jpg");
+    background-image: url("./assets/crew/background-crew-tablet.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -273,15 +278,16 @@ hr {
     height: 46vh;
   }
   .right-div img {
-    width: clamp(10vw, 60vw, 100vw);
-    margin-top: 4.4rem;
+    width: clamp(10vw, 40vw, 100vw);
+    margin-top: 9rem;
   }
 
   .spans {
     display: flex;
-    gap: 15px;
+    gap: 25px;
     position: relative;
-    bottom: 5rem;
+    bottom: 3rem;
+    
   }
 
   .spans span {
@@ -355,7 +361,7 @@ hr {
   .section-nav {
     width: 100%;
     height: 100vh;
-    background-image: url("../starter-code/assets/crew/background-crew-desktop.jpg");
+    background-image: url("./assets/crew/background-crew-desktop.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
